@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://santifffwork404-stack.github.io/sitemap.xml
