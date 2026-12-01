@@ -230,3 +230,6 @@ form .btn{justify-self:start}
 @media(max-width:899px){.hero-c,.state .hero-c{margin-top:24px}}
 @media(max-width:899px){.card.ch>.bgs{width:140px;height:140px}}
 @media(min-width:900px){.folder .f{aspect-ratio:1/.62}.folder img{width:32%;left:34%}.folder .front{padding:30px 34px}}
+.badge.real{background:var(--blue);border-color:var(--blue);color:#fff}
+.review{margin:28px 0 8px;padding-left:24px;border-left:3px solid var(--blue-hi);max-width:70ch}
+.review blockquote{margin:0;font-size:clamp(17px,1.35vw,20px)}
