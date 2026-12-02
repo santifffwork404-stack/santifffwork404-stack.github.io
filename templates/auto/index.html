@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-kk="Шатун: Алматыдағы автосервис">Шатун: автосервис в Алматы</title>
+<meta name="description" content="Автосервис: диагностика, двигатель, тормоза, подвеска, шины. Цены из Google Таблицы, запись на ремонт в Telegram.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#e4e4df">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ff6a1a'/%3E%3Ccircle cx='16' cy='9' r='5' fill='none' stroke='%2320252b' stroke-width='3'/%3E%3Ccircle cx='16' cy='24' r='3' fill='%2320252b'/%3E%3Cpath d='M16 14v8' stroke='%2320252b' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&amp;family=Tektur:wght@600;800&amp;display=swap">
+<link rel="stylesheet" href="core.css">
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="data.js" defer></script>
+<script src="site.js" defer></script>
+<script src="core.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#form" data-kk="Жазылуға өту">К записи</a>
+
+<header class="top">
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6"/><circle cx="16" cy="9" r="5"/><circle class="pin" cx="16" cy="24" r="3"/><path d="M16 14v8"/></svg><span data-set="название">Шатун</span></a>
+  <nav class="nav" aria-label="Разделы" data-kk-label="Бөлімдер">
+    <a href="#prices" data-kk="Бағалар">Цены</a>
+    <a href="#steps" data-kk="Қалай жұмыс істейміз">Как работаем</a>
+    <a href="#form" data-kk="Жазылу">Записаться</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Язык сайта" data-kk-label="Сайт тілі">
+    <button type="button" data-lang="ru" lang="ru">РУС</button><button type="button" data-lang="kk" lang="kk">ҚАЗ</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="hero-text">
+      <p class="news" data-if="объявление"><span data-set="объявление"></span></p>
+      <h1 id="hero-h" data-kk="Қай жерден тықылдайтынын көрсетіңіз">Покажите, где стучит</h1>
+      <p class="lead" data-kk="Көлік бөлігін басыңыз: жұмыс бағасын көрсетеміз. Жөндеуге өтінімді түнде де қалдыруға болады, таңертең хабарласамыз.">Нажмите на узел машины, и мы покажем цены на работу. Заявку на ремонт можно оставить даже ночью, утром перезвоним.</p>
+    </div>
+    <div class="car">
+      <svg viewBox="0 0 800 300" aria-hidden="true">
+        <path class="ground" d="M20 262h760"/>
+        <path class="body" d="M60 200l10-40q10-20 50-25l130-10q50-45 110-55h160q50 2 100 50l80 10q40 6 45 40l3 30q0 12-13 12h-75a60 60 0 0 0-120 0H270a60 60 0 0 0-120 0H75q-15 0-15-12z"/>
+        <path class="glass" d="M275 125q45-37 90-43h75v43zM455 82h60q45 4 85 43H455z"/>
+        <path class="line" d="M447 82v118M240 160h460"/>
+        <path class="lamp" d="M62 168h26v14H64zM730 150l14 2v16h-16z"/>
+        <g class="wheel"><circle cx="210" cy="212" r="48"/><circle class="rim" cx="210" cy="212" r="26"/><circle class="hub" cx="210" cy="212" r="7"/></g>
+        <g class="wheel"><circle cx="600" cy="212" r="48"/><circle class="rim" cx="600" cy="212" r="26"/><circle class="hub" cx="600" cy="212" r="7"/></g>
+      </svg>
+      <button type="button" class="spot" style="--x:19%;--y:47%" data-cat="Двигатель"><i></i><span data-kk="Қозғалтқыш">Двигатель</span></button>
+      <button type="button" class="spot" style="--x:43%;--y:33%" data-cat="Диагностика"><i></i><span data-kk="Диагностика">Диагностика</span></button>
+      <button type="button" class="spot" style="--x:26%;--y:71%" data-cat="Тормоза"><i></i><span data-kk="Тежегіштер">Тормоза</span></button>
+      <button type="button" class="spot" style="--x:75%;--y:50%" data-cat="Подвеска"><i></i><span data-kk="Аспа">Подвеска</span></button>
+      <button type="button" class="spot" style="--x:75%;--y:84%" data-cat="Шины"><i></i><span data-kk="Шиналар">Шины</span></button>
+    </div>
+  </section>
+
+  <section class="prices" id="prices" aria-labelledby="prices-h">
+    <div class="prices-head">
+      <h2 id="prices-h" data-kk="Жұмыс бағасы">Цены на работу</h2>
+      <p data-kk="Бөлшектер бөлек есептеледі. Нақты бағаны диагностикадан кейін жұмысты бастамай тұрып айтамыз.">Запчасти считаются отдельно. Точную сумму называем после диагностики, до начала работ.</p>
+    </div>
+    <div class="tabs" data-tabs="price-list" aria-labelledby="prices-h"></div>
+    <div id="price-list" class="price-list" data-list="Услуги" data-group="категория">
+      <template data-tpl="group"><div class="cat"><h3 class="vh" data-f="категория"></h3><ul data-items></ul></div></template>
+      <template data-tpl="item"><li class="row"><span class="nm" data-f="название"></span><span class="tm" data-f="время"></span><b class="pr" data-f="цена"></b><button type="button" class="go" data-attr="data-service:название" data-kk="Жазылу">Записаться</button></li></template>
+    </div>
+  </section>
+
+  <section class="steps" id="steps" aria-labelledby="steps-h">
+    <h2 id="steps-h" data-kk="Қалай жұмыс істейміз">Как мы работаем</h2>
+    <ol>
+      <li><b data-kk="Өтінім қалдырасыз">Вы оставляете заявку</b><span data-kk="Сайтта, кез келген уақытта. Ол бірден шеберге Telegram арқылы келеді.">На сайте, в любое время. Она сразу приходит мастеру в Telegram.</span></li>
+      <li><b data-kk="Қоңырау шаламыз">Мы перезваниваем</b><span data-kk="Жұмыс уақытында, келу уақытын келісеміз.">В рабочее время и договариваемся, когда приехать.</span></li>
+      <li><b data-kk="Диагностика және смета">Диагностика и смета</b><span data-kk="Не істейтінімізді және қанша тұратынын жұмысқа дейін айтамыз.">До начала работ говорим, что делаем и сколько это стоит.</span></li>
+      <li><b data-kk="Жөндеу және кепілдік">Ремонт и гарантия</b><span><span data-kk="Кепілдік:">Гарантия:</span> <span data-set="гарантия"></span>.</span></li>
+    </ol>
+  </section>
+
+  <section class="book" id="form" aria-labelledby="form-h">
+    <form data-form="Запись в автосервис Шатун" novalidate>
+      <h2 id="form-h" data-kk="Жөндеуге жазылу">Записаться на ремонт</h2>
+      <div class="two">
+        <label><span data-kk="Атыңыз">Имя</span><input name="Имя" required autocomplete="name"></label>
+        <label><span>Телефон</span><input type="tel" name="Телефон" required autocomplete="tel" placeholder="+7 700 000 00 00" pattern="\+7 \d{3} \d{3} \d{2} \d{2}"></label>
+      </div>
+      <div class="two">
+        <label><span data-kk="Көлік">Машина</span><input name="Машина" required placeholder="Toyota Camry 2015"></label>
+        <label><span data-kk="Ыңғайлы күн">Удобный день</span><input type="date" name="Удобный день"></label>
+      </div>
+      <label><span data-kk="Қызмет">Услуга</span><select name="Услуга" data-options="Услуги" data-group="категория" data-with-price><option value="Не знаю, нужна диагностика" data-keep data-kk="Білмеймін, диагностика керек">Не знаю, нужна диагностика</option></select></label>
+      <label><span data-kk="Не болды (міндетті емес)">Что случилось (необязательно)</span><textarea name="Описание" rows="3" placeholder="Например, стук спереди справа на кочках" data-kk-ph="Мысалы, шұңқырда алдыңғы оң жақтан тықылдайды"></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit" data-kk="Өтінім жіберу">Отправить заявку</button>
+      <p data-status role="status" aria-live="polite"></p>
+    </form>
+    <aside class="contacts" aria-label="Контакты" data-kk-label="Байланыс">
+      <figure class="photo" data-photo>
+        <img data-set-img="фото" alt="">
+        <svg class="pic-ill" viewBox="0 0 400 220" aria-hidden="true"><rect width="400" height="220" fill="#3d5a73"/><rect x="40" y="60" width="320" height="160" fill="#20252b"/><path d="M40 60h320" stroke="#ff6a1a" stroke-width="10"/><path d="M60 80h280M60 100h280M60 120h280M60 140h280M60 160h280M60 180h280M60 200h280" stroke="#3a424b" stroke-width="8"/><text x="200" y="44" text-anchor="middle" font-family="Tektur, sans-serif" font-weight="800" font-size="26" fill="#e4e4df">ШАТУН</text></svg>
+      </figure>
+      <p class="addr" data-set="адрес"></p>
+      <p data-set="часы"></p>
+      <p class="phone" data-if="телефон"><a data-href="tel:{телефон|tel}" data-set="телефон"></a></p>
+      <div class="cta">
+        <a class="btn btn-line" data-href="{2гис}" target="_blank" rel="noopener" data-kk="2ГИС-те ашу">Открыть в 2ГИС</a>
+        <a class="btn btn-line" data-href="https://wa.me/{whatsapp|digits}" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-line" data-href="https://t.me/{telegram|tg}" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </aside>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© 2026 <span data-kk="автосервис">автосервис</span> «<span data-set="название">Шатун</span>»</span>
+  <a href="https://santifffwork404-stack.github.io/" target="_blank" rel="noopener" data-kk="Сайтты S.N.T.F 404 жасады">Сайт сделал S.N.T.F 404</a>
+</footer>
+</body>
+</html>
