@@ -1,0 +1,10 @@
+# Рабочие файлы шаблонов: лежат только в папке на компе, на сайт и в GitHub не попадают
+templates/ИНСТРУКЦИЯ.md
+templates/apps-script/
+templates/*/таблица.xlsx
+*.xlsx
+*.gs
+*.md
+.env
+.env.*
+Thumbs.db

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-kk="Бритва: Алматыдағы барбершоп">Бритва: барбершоп в Алматы</title>
+<meta name="description" content="Барбершоп: стрижки, борода, бритье опасной бритвой. Прайс из Google Таблицы, онлайн-запись в Telegram.">
+<meta name="theme-color" content="#4a1519">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%234a1519'/%3E%3Cpath d='M6 20l16-12 4 4-16 12z' fill='%23ede6da'/%3E%3Cpath d='M6 20l4 4' stroke='%23b08d57' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&amp;family=Oswald:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="core.css">
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="data.js" defer></script>
+<script src="site.js" defer></script>
+<script src="core.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#form" data-kk="Жазылуға өту">К записи</a>
+
+<header class="top">
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="blade" d="M4 21L22 8l5 5L9 26z"/><path class="grip" d="M4 21l5 5"/></svg><span data-set="название">Бритва</span></a>
+  <nav class="nav" aria-label="Разделы" data-kk-label="Бөлімдер">
+    <a href="#prices" data-kk="Бағалар">Цены</a>
+    <a href="#team" data-kk="Шеберлер">Мастера</a>
+    <a href="#form" data-kk="Жазылу">Записаться</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Язык сайта" data-kk-label="Сайт тілі">
+    <button type="button" data-lang="ru" lang="ru">РУС</button><button type="button" data-lang="kk" lang="kk">ҚАЗ</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="pole" aria-hidden="true"><span class="cap"></span><span class="tube"></span><span class="cap"></span></div>
+    <div class="hero-text">
+      <p class="news" data-if="объявление"><span data-set="объявление"></span></p>
+      <h1 data-kk="Алдын ала жазылу бойынша шаш аламыз және қырамыз">Стрижем и бреем по записи</h1>
+      <p class="lead" data-kk="Шеберді, қызметті және уақытты таңдаңыз. Өтінімді түнде қалдырсаңыз, таңертең хабарласып, растаймыз.">Выберите мастера, услугу и время. Если оставите заявку ночью, утром напишем и подтвердим запись.</p>
+      <div class="cta">
+        <a class="btn" href="#form" data-kk="Жазылу">Записаться</a>
+        <a class="btn btn-line" href="#prices" data-kk="Бағалар">Цены</a>
+      </div>
+      <p class="hours" data-set="часы" data-hide-empty></p>
+    </div>
+  </section>
+
+  <section class="prices" id="prices" aria-labelledby="prices-h">
+    <h2 id="prices-h" data-kk="Бағалар">Цены</h2>
+    <div class="price-cols" data-list="Услуги" data-group="категория">
+      <template data-tpl="group"><section class="cat"><h3 data-f="категория"></h3><ul data-items></ul></section></template>
+      <template data-tpl="item"><li class="row"><span class="nm" data-f="название"></span><span class="dots" aria-hidden="true"></span><b class="pr" data-f="цена"></b><span class="tm" data-f="время"></span></li></template>
+    </div>
+  </section>
+
+  <section class="team" id="team" aria-labelledby="team-h">
+    <h2 id="team-h" data-kk="Шеберлер">Мастера</h2>
+    <ul class="team-list" data-list="Мастера">
+      <template data-tpl="item"><li class="master">
+        <figure class="pic" data-photo>
+          <img data-img="фото" alt="" loading="lazy">
+          <svg class="pic-ill" viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="#5e2329"/><circle cx="150" cy="118" r="58" fill="#b08d57"/><path d="M92 118q0 70 58 86 58-16 58-86-20 26-58 26t-58-26z" fill="#1f1a17"/><path d="M40 300q10-80 110-80t110 80z" fill="#1f1a17"/><path d="M96 92q10-46 54-46t54 46q-24-14-54-14t-54 14z" fill="#1f1a17"/></svg>
+        </figure>
+        <h3 data-f="имя"></h3>
+        <p data-f="описание"></p>
+        <button type="button" class="pick" data-attr="data-master:имя" data-kk="Осы шеберге жазылу">Записаться к мастеру</button>
+      </li></template>
+    </ul>
+  </section>
+
+  <section class="book" id="form" aria-labelledby="form-h">
+    <form data-form="Запись в барбершоп Бритва" novalidate>
+      <h2 id="form-h" data-kk="Онлайн жазылу">Онлайн-запись</h2>
+      <div class="two">
+        <label><span data-kk="Шебер">Мастер</span><select name="Мастер" data-options="Мастера"><option value="Любой свободный" data-keep data-kk="Кез келген бос шебер">Любой свободный</option></select></label>
+        <label><span data-kk="Қызмет">Услуга</span><select name="Услуга" data-options="Услуги" data-group="категория" data-with-price required><option value="" data-keep data-kk="Таңдаңыз">Выберите</option></select></label>
+      </div>
+      <div class="two">
+        <label><span data-kk="Күні">Дата</span><input type="date" name="Дата" required></label>
+        <label><span data-kk="Уақыты">Время</span><select name="Время" required data-slots><option value="" data-kk="Таңдаңыз">Выберите</option></select></label>
+      </div>
+      <div class="two">
+        <label><span data-kk="Атыңыз">Имя</span><input name="Имя" required autocomplete="name"></label>
+        <label><span>Телефон</span><input type="tel" name="Телефон" required autocomplete="tel" placeholder="+7 700 000 00 00" pattern="\+7 \d{3} \d{3} \d{2} \d{2}"></label>
+      </div>
+      <label><span data-kk="Қосымша (міндетті емес)">Комментарий (необязательно)</span><textarea name="Комментарий" rows="2" placeholder="Например, хочу как на фото" data-kk-ph="Мысалы, суреттегідей болсын"></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit" data-kk="Жазылу">Записаться</button>
+      <p class="small" data-kk="Жазылу шебер растағаннан кейін ғана күшіне енеді.">Запись в силе, когда мастер ее подтвердит.</p>
+      <p data-status role="status" aria-live="polite"></p>
+    </form>
+    <aside class="contacts" aria-label="Контакты" data-kk-label="Байланыс">
+      <figure class="pic room" data-photo>
+        <img data-set-img="фото" alt="">
+        <svg class="pic-ill" viewBox="0 0 400 260" aria-hidden="true"><rect width="400" height="260" fill="#1f1a17"/><rect x="40" y="40" width="130" height="150" rx="65" fill="#3a2f28" stroke="#b08d57" stroke-width="6"/><rect x="230" y="40" width="130" height="150" rx="65" fill="#3a2f28" stroke="#b08d57" stroke-width="6"/><path d="M60 230h100v-24H60zM250 230h100v-24H250z" fill="#5e2329"/><rect x="0" y="230" width="400" height="30" fill="#b08d57"/></svg>
+      </figure>
+      <p class="addr" data-set="адрес"></p>
+      <p data-set="часы"></p>
+      <p class="phone" data-if="телефон"><a data-href="tel:{телефон|tel}" data-set="телефон"></a></p>
+      <div class="cta">
+        <a class="btn btn-line" data-href="{2гис}" target="_blank" rel="noopener" data-kk="2ГИС-те ашу">Открыть в 2ГИС</a>
+        <a class="btn btn-line" data-href="https://wa.me/{whatsapp|digits}" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-line" data-href="https://t.me/{telegram|tg}" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn btn-line" data-href="https://instagram.com/{instagram|tg}" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </aside>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© 2026 <span data-kk="барбершоп">барбершоп</span> «<span data-set="название">Бритва</span>»</span>
+  <a href="https://santifffwork404-stack.github.io/" target="_blank" rel="noopener" data-kk="Сайтты S.N.T.F 404 жасады">Сайт сделал S.N.T.F 404</a>
+</footer>
+</body>
+</html>

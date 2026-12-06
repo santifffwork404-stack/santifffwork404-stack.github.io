@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-kk="Булка: Алматыдағы кофехана мен наубайхана">Булка: кофейня и пекарня в Алматы</title>
+<meta name="description" content="Кофейня-пекарня: кофе, хлеб на закваске и выпечка. Меню и цены обновляются из Google Таблицы.">
+<meta name="theme-color" content="#dde6ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='17' r='13' fill='%23e5a03a'/%3E%3Cpath d='M9 13c3 2 4 6 3 10M16 11c2 3 2 9 0 12M23 13c-3 2-4 6-3 10' stroke='%231c2846' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;500&amp;family=Nunito:wght@400;600;800&amp;family=Yeseva+One&amp;display=swap">
+<link rel="stylesheet" href="core.css">
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="data.js" defer></script>
+<script src="site.js" defer></script>
+<script src="core.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#menu" data-kk="Мәзірге өту">К меню</a>
+
+<header class="top">
+  <a class="brand" href="#top"><svg class="bun" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="17" r="13"/><path d="M9 13c3 2 4 6 3 10M16 11c2 3 2 9 0 12M23 13c-3 2-4 6-3 10"/></svg><span data-set="название">Булка</span></a>
+  <nav class="nav" aria-label="Разделы" data-kk-label="Бөлімдер">
+    <a href="#menu" data-kk="Мәзір">Меню</a>
+    <a href="#where" data-kk="Біз қайдамыз">Где мы</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Язык сайта" data-kk-label="Сайт тілі">
+    <button type="button" data-lang="ru" lang="ru">РУС</button><button type="button" data-lang="kk" lang="kk">ҚАЗ</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="news" data-if="объявление"><span data-set="объявление"></span></p>
+      <h1 data-kk="Таңғы кофеге пештен шыққан нан">Хлеб из печи к утреннему кофе</h1>
+      <p class="lead" data-kk="Күн сайын кофе қайнатамыз және нан пісіреміз. Отырып кетіңіз немесе өзіңізбен алыңыз.">Каждый день варим кофе и печем хлеб. Посидите у нас или возьмите с собой.</p>
+      <p class="hours" data-if="часы"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-set="часы"></span></p>
+      <div class="cta">
+        <a class="btn btn-main" href="#menu" data-kk="Мәзірді қарау">Смотреть меню</a>
+        <a class="btn btn-line" href="#where" data-kk="Қалай жетуге болады">Как добраться</a>
+      </div>
+    </div>
+
+    <section class="menu" id="menu" aria-labelledby="menu-h">
+      <h2 id="menu-h" data-kk="Мәзір">Меню</h2>
+      <div class="tabs" aria-labelledby="menu-h" data-tabs="menu-list"></div>
+      <div class="board">
+        <div class="board-in" id="menu-list" data-list="Меню" data-group="категория">
+          <template data-tpl="group"><section class="cat"><h3 class="vh" data-f="категория"></h3><ul data-items></ul></section></template>
+          <template data-tpl="item"><li class="row"><span class="nm" data-f="название"></span><span class="pr" data-f="цена"></span><span class="ds"><span data-f="описание"></span><span class="por" data-f="порция"></span></span></li></template>
+        </div>
+      </div>
+      <p class="board-note" data-kk="Бағалар теңгемен. Барлығын өзіңізбен алып кетуге болады.">Цены в тенге. Все можно взять с собой.</p>
+    </section>
+  </section>
+
+  <section class="where" id="where" aria-labelledby="where-h">
+    <figure class="shop" data-photo>
+      <img data-set-img="фото" alt="">
+      <svg class="shop-ill" viewBox="0 0 400 300" aria-hidden="true">
+        <rect x="40" y="60" width="320" height="230" fill="#f4f6fa"/>
+        <rect x="40" y="40" width="320" height="34" fill="#1c2846"/>
+        <text x="200" y="64" text-anchor="middle" fill="#f4f6fa" font-family="Martian Mono, monospace" font-size="18" letter-spacing="6">БУЛКА</text>
+        <path d="M30 74h340l-14 44H44z" fill="#e5a03a"/>
+        <defs><pattern id="scal" width="28" height="14" patternUnits="userSpaceOnUse" x="44"><circle cx="14" cy="0" r="14" fill="#e5a03a"/></pattern></defs><rect x="44" y="118" width="312" height="14" fill="url(#scal)"/>
+        <path d="M80 74l-6 44M120 74l-4 44M160 74l-2 44M200 74v44M240 74l2 44M280 74l4 44M320 74l6 44" stroke="#c9822a" stroke-width="10"/>
+        <rect x="70" y="150" width="150" height="110" rx="4" fill="#9fb4cf"/>
+        <path d="M70 205h150M145 150v110" stroke="#f4f6fa" stroke-width="4"/>
+        <circle cx="110" cy="232" r="14" fill="#e5a03a"/><circle cx="186" cy="232" r="10" fill="#e5a03a"/><path d="M164 196c6-14 26-14 32 0z" fill="#e5a03a"/>
+        <rect x="250" y="150" width="80" height="140" rx="4" fill="#1c2846"/>
+        <circle cx="316" cy="224" r="4" fill="#e5a03a"/>
+        <rect x="0" y="288" width="400" height="12" fill="#1c2846"/>
+      </svg>
+    </figure>
+    <div class="where-text">
+      <h2 id="where-h" data-kk="Біз қайдамыз">Где мы</h2>
+      <dl>
+        <div data-if="адрес"><dt data-kk="Мекенжай">Адрес</dt><dd data-set="адрес"></dd></div>
+        <div data-if="часы"><dt data-kk="Жұмыс уақыты">Часы работы</dt><dd data-set="часы"></dd></div>
+        <div data-if="телефон"><dt data-kk="Телефон">Телефон</dt><dd><a data-href="tel:{телефон|tel}" data-set="телефон"></a></dd></div>
+      </dl>
+      <div class="cta">
+        <a class="btn btn-main" data-href="{2гис}" target="_blank" rel="noopener" data-kk="2ГИС-те ашу">Открыть в 2ГИС</a>
+        <a class="btn btn-line" data-href="https://wa.me/{whatsapp|digits}" target="_blank" rel="noopener" data-kk="WhatsApp-қа жазу">Написать в WhatsApp</a>
+        <a class="btn btn-line" data-href="https://t.me/{telegram|tg}" target="_blank" rel="noopener" data-kk="Telegram-ға жазу">Написать в Telegram</a>
+        <a class="btn btn-line" data-href="https://instagram.com/{instagram|tg}" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© 2026 <span data-set="название">Булка</span></span>
+  <a href="https://santifffwork404-stack.github.io/" target="_blank" rel="noopener" data-kk="Сайтты S.N.T.F 404 жасады">Сайт сделал S.N.T.F 404</a>
+</footer>
+</body>
+</html>

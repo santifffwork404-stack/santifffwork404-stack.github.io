@@ -233,3 +233,8 @@ form .btn{justify-self:start}
 .badge.real{background:var(--blue);border-color:var(--blue);color:#fff}
 .review{margin:28px 0 8px;padding-left:24px;border-left:3px solid var(--blue-hi);max-width:70ch}
 .review blockquote{margin:0;font-size:clamp(17px,1.35vw,20px)}
+
+/* Шаблоны в папке «Сайты» */
+.tpl-head{padding-block:80px 32px;border-top:1px solid var(--line)}
+.tpl-head h2{margin-bottom:16px}
+.tpl .work h3{font-size:clamp(26px,2.6vw,38px)}

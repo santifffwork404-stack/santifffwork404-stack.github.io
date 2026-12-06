@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-kk="Тау: Алматыдағы хостел">Тау: хостел в Алматы</title>
+<meta name="description" content="Хостел в центре Алматы: места и номера, цены за ночь, онлайн-заявка на бронь.">
+<meta name="theme-color" content="#eaf1ef">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163a33'/%3E%3Cpath d='M4 25l8-12 4 5 5-9 7 16z' fill='%23eaf1ef'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&amp;family=Rubik:wght@600;700&amp;display=swap">
+<link rel="stylesheet" href="core.css">
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="data.js" defer></script>
+<script src="site.js" defer></script>
+<script src="core.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#book" data-kk="Брондауға өту">К бронированию</a>
+
+<header class="top">
+  <a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M4 25l8-12 4 5 5-9 7 16z"/></svg><span data-set="название">Тау</span></a>
+  <nav class="nav" aria-label="Разделы" data-kk-label="Бөлімдер">
+    <a href="#rooms" data-kk="Бөлмелер">Номера</a>
+    <a href="#perks" data-kk="Жайлылықтар">Удобства</a>
+    <a href="#way" data-kk="Қалай жетуге болады">Как добраться</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Язык сайта" data-kk-label="Сайт тілі">
+    <button type="button" data-lang="ru" lang="ru">РУС</button><button type="button" data-lang="kk" lang="kk">ҚАЗ</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="news" data-if="объявление"><span data-set="объявление"></span></p>
+      <h1 data-kk="Алматы орталығындағы тауға қарайтын хостел">Хостел в центре Алматы с видом на горы</h1>
+      <p class="lead"><span data-kk="Орын түнге">Место за ночь</span> <b data-min-price></b>. <span data-kk="Келу">Заезд</span> <span data-set="заезд"></span>, <span data-kk="кету">выезд</span> <span data-set="выезд"></span>.</p>
+    </div>
+
+    <form class="book" id="book" data-form="Бронь: хостел Тау" novalidate aria-labelledby="book-h">
+      <h2 id="book-h" data-kk="Орын брондау">Забронировать место</h2>
+      <div class="two">
+        <label><span data-kk="Келу күні">Заезд</span><input type="date" name="Заезд" required></label>
+        <label><span data-kk="Кету күні">Выезд</span><input type="date" name="Выезд" required></label>
+      </div>
+      <div class="two">
+        <label><span data-kk="Қонақтар">Гостей</span><input type="number" name="Гостей" min="1" max="20" value="1" required inputmode="numeric"></label>
+        <label><span data-kk="Бөлме">Номер</span><select name="Номер" data-options="Номера" required><option value="" data-keep data-kk="Таңдаңыз">Выберите</option></select></label>
+      </div>
+      <p class="sum" data-sum aria-live="polite"></p>
+      <input type="hidden" name="Сумма (примерно)" data-sum-field>
+      <label><span data-kk="Атыңыз">Имя</span><input name="Имя" required autocomplete="name"></label>
+      <label><span>Телефон</span><input type="tel" name="Телефон" required autocomplete="tel" placeholder="+7 700 000 00 00" pattern="\+7 \d{3} \d{3} \d{2} \d{2}"></label>
+      <label><span data-kk="Қосымша (міндетті емес)">Комментарий (необязательно)</span><textarea name="Комментарий" rows="2" placeholder="Например, приедем поздно ночью" data-kk-ph="Мысалы, түнде кеш келеміз"></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit" data-kk="Өтінім жіберу">Отправить заявку</button>
+      <p class="small" data-kk="Түнде жазсаңыз, таңертең жауап береміз. Төлем орналасқан кезде.">Если пишете ночью, ответим утром. Оплата при заселении.</p>
+      <p data-status role="status" aria-live="polite"></p>
+    </form>
+
+    <svg class="ridge" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true">
+      <path class="far" d="M0 170L120 120 210 150 330 70 420 110 520 40 640 120 720 90 830 30 960 110 1060 70 1180 130 1300 60 1440 120V260H0z"/>
+      <path class="snow" d="M330 70l-34 22 16 2 18-10 14 12 12-4zM520 40l-40 30 22-4 18 12 16-14 18 4zM830 30l-44 34 24-6 20 12 16-16 22 2zM1300 60l-36 26 20-4 16 10 14-12 20 2z"/>
+      <path class="near" d="M0 210L160 170 300 200 460 150 600 200 760 160 900 210 1060 170 1220 205 1440 165V260H0z"/>
+    </svg>
+  </section>
+
+  <section class="rooms" id="rooms" aria-labelledby="rooms-h">
+    <h2 id="rooms-h" data-kk="Бөлмелер мен бағалар">Номера и цены</h2>
+    <ul class="room-list" data-list="Номера">
+      <template data-tpl="item"><li class="room">
+        <figure class="pic" data-photo>
+          <img data-img="фото" alt="" loading="lazy">
+          <svg class="pic-ill" viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="#d7e5e1"/><rect x="34" y="24" width="96" height="74" rx="4" fill="#bfd8e2"/><path d="M34 98l26-30 16 16 22-30 32 44z" fill="#2f5a50"/><path d="M98 54l-8 10 8-2 6 4z" fill="#fff"/><rect x="34" y="24" width="96" height="74" rx="4" fill="none" stroke="#163a33" stroke-width="6"/><rect x="96" y="128" width="196" height="40" rx="6" fill="#f29e4c"/><rect x="236" y="110" width="48" height="24" rx="8" fill="#fff"/><rect x="286" y="96" width="10" height="88" fill="#163a33"/><rect x="92" y="118" width="10" height="66" fill="#163a33"/><rect x="0" y="184" width="320" height="16" fill="#163a33"/></svg>
+        </figure>
+        <div class="tag"><b data-f="цена"></b><span>/ <span data-kk="түн">ночь</span> · <span data-f="за"></span></span></div>
+        <h3 data-f="название"></h3>
+        <p data-f="описание"></p>
+        <button type="button" class="pick" data-attr="data-room:название" data-kk="Осы бөлмені таңдау">Выбрать этот номер</button>
+      </li></template>
+    </ul>
+  </section>
+
+  <section class="perks" id="perks" aria-labelledby="perks-h">
+    <h2 id="perks-h" data-kk="Бағаға кіреді">Что входит в цену</h2>
+    <ul data-list="Удобства">
+      <template data-tpl="item"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-f="название"></span></li></template>
+    </ul>
+    <dl class="rules">
+      <div><dt data-kk="Келу">Заезд</dt><dd data-set="заезд"></dd></div>
+      <div><dt data-kk="Кету">Выезд</dt><dd data-set="выезд"></dd></div>
+    </dl>
+  </section>
+
+  <section class="way" id="way" aria-labelledby="way-h">
+    <figure class="pic way-pic" data-photo>
+      <img data-set-img="фото" alt="">
+      <svg class="pic-ill" viewBox="0 0 480 300" aria-hidden="true"><rect width="480" height="300" fill="#bfd8e2"/><path d="M0 190l80-60 50 30 90-90 70 60 60-40 130 100v110H0z" fill="#2f5a50"/><path d="M220 70l-26 24 14-2 12 10 12-12 16 4zM80 130l-20 16 12-2 8 6 8-8z" fill="#fff"/><rect x="150" y="150" width="180" height="150" fill="#eaf1ef"/><path d="M140 150l100-50 100 50z" fill="#f29e4c"/><rect x="176" y="180" width="40" height="40" fill="#163a33"/><rect x="264" y="180" width="40" height="40" fill="#163a33"/><rect x="216" y="236" width="48" height="64" fill="#163a33"/><text x="240" y="140" text-anchor="middle" font-family="Rubik, sans-serif" font-weight="700" font-size="20" fill="#163a33">ТАУ</text></svg>
+    </figure>
+    <div>
+      <h2 id="way-h" data-kk="Қалай жетуге болады">Как добраться</h2>
+      <p class="addr" data-set="адрес"></p>
+      <p class="how" data-set="как добраться" data-hide-empty></p>
+      <p class="phone" data-if="телефон"><a data-href="tel:{телефон|tel}" data-set="телефон"></a></p>
+      <div class="cta">
+        <a class="btn" data-href="{2гис}" target="_blank" rel="noopener" data-kk="2ГИС-те ашу">Открыть в 2ГИС</a>
+        <a class="btn btn-line" data-href="https://wa.me/{whatsapp|digits}" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-line" data-href="https://t.me/{telegram|tg}" target="_blank" rel="noopener">Telegram</a>
+        <a class="btn btn-line" data-href="https://instagram.com/{instagram|tg}" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>© 2026 <span data-kk="хостел">хостел</span> «<span data-set="название">Тау</span>»</span>
+  <a href="https://santifffwork404-stack.github.io/" target="_blank" rel="noopener" data-kk="Сайтты S.N.T.F 404 жасады">Сайт сделал S.N.T.F 404</a>
+</footer>
+</body>
+</html>
